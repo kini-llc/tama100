@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#15191C">
-<meta name="description" content="八王子・多摩で挑戦する100人が集い、一人ひとりの物語を「札」として残す一夜。2027年3月3日（水）八王子エルシィ。特別講演 横川竟氏（株式会社高倉町珈琲 代表取締役会長）。">
+<meta name="description" content="八王子経営者フォーラム2027「経営者は、何を守るのか」。2027年3月3日（水）いちょうホール小ホール。特別講演 横川竟氏（すかいらーく創業者・株式会社高倉町珈琲 代表取締役会長）「売れて・喜ばれて・儲かる」。">
 <meta property="og:type" content="website">
-<meta property="og:title" content="多摩の挑戦者100人｜八王子経営者フォーラム2027">
-<meta property="og:description" content="主役は、参加する100人。2027年3月3日（水）八王子エルシィ。">
-<title>多摩の挑戦者100人｜八王子経営者フォーラム2027</title>
+<meta property="og:title" content="経営者は、何を守るのか｜八王子経営者フォーラム2027">
+<meta property="og:description" content="特別講演 横川竟氏「売れて・喜ばれて・儲かる」。2027年3月3日（水）いちょうホール小ホール。">
+<title>経営者は、何を守るのか｜八王子経営者フォーラム2027</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -39,14 +39,14 @@ a{color:inherit}
 
 /* ヒーロー */
 .hero{background:var(--sumi);color:#fff;position:relative;overflow:hidden;isolation:isolate}
-.hero::before{content:"100";position:absolute;right:-.06em;top:.02em;font-family:var(--font);font-weight:900;font-size:clamp(260px,46vw,640px);line-height:1;letter-spacing:-.06em;color:rgba(255,255,255,.045);pointer-events:none;z-index:-1}
+.hero::before{content:"守";position:absolute;right:-.06em;top:.02em;font-family:var(--font);font-weight:900;font-size:clamp(260px,46vw,640px);line-height:1;letter-spacing:-.06em;color:rgba(255,255,255,.045);pointer-events:none;z-index:-1}
 .hero::after{content:"";position:absolute;right:0;top:0;bottom:0;width:10px;background:var(--shu);z-index:-1}
 .hero-inner{padding:28px 0 96px}
 .brand{font-size:14px;color:#D9DCDA;letter-spacing:.06em}
 .hero-main{padding-top:68px;max-width:860px}
 .hero-kicker{display:inline-block;border:1px solid rgba(255,255,255,.45);padding:5px 12px;font-size:14px;letter-spacing:.06em;margin:0 0 26px;color:#EDEDEB}
 .hero h1{font-weight:900;font-size:clamp(54px,10vw,120px);line-height:1.08;letter-spacing:-.03em;margin:0}
-.hero h1 .hundred{color:var(--shu-soft)}
+.hero h1 .accent{color:var(--shu-soft)}
 .hero-subtitle{font-size:16px;font-weight:700;letter-spacing:.12em;margin:22px 0 34px;color:#E2E4E2}
 .hero-message{font-weight:700;font-size:clamp(22px,3.6vw,34px);line-height:1.6;margin:0 0 34px}
 .hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px}
@@ -169,22 +169,29 @@ footer a{color:#E2E4E2}
   .fuda .nm{font-size:13px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* 横川さんのことば */
+.quotes{background:var(--sumi);padding:26px 24px;border-radius:6px;box-shadow:8px 8px 0 var(--shu);color:#fff}
+.quotes .q-head{font-size:13px;color:var(--hinoki);font-weight:700;letter-spacing:.08em;margin:0 0 6px}
+.quotes blockquote{margin:0;padding:16px 0;border-bottom:1px solid #3E4549;font-size:clamp(17px,2vw,19px);font-weight:700;line-height:1.75}
+.quotes blockquote:last-of-type{border-bottom:0}
+.quotes cite{display:block;font-style:normal;font-size:12px;font-weight:400;color:#B9BEBC;margin-top:6px}
 </style>
 </head>
 <body>
-<div class="topline">2027年3月3日（水）八王子エルシィで開催</div>
+<div class="topline">2027年3月3日（水）いちょうホール小ホールで開催</div>
 
 <header class="hero">
   <div class="container hero-inner">
     <div class="brand">主催　八王子市倫理法人会</div>
     <div class="hero-main">
-      <p class="hero-kicker">100人の挑戦者が、ひとつの夜に集う</p>
-      <h1>多摩の<br>挑戦者<span class="hundred">100</span>人</h1>
-      <p class="hero-subtitle">八王子経営者フォーラム2027</p>
-      <p class="hero-message">挑戦は、まだ終わらない。<br>次の一歩を、この夜から。</p>
+      <p class="hero-kicker">八王子経営者フォーラム2027</p>
+      <h1>経営者は、<br>何を<span class="accent">守る</span>のか。</h1>
+      <p class="hero-subtitle">特別講演　横川 竟 氏（すかいらーく創業者・高倉町珈琲 会長）</p>
+      <p class="hero-message">売上、人、後継ぎ。<br>一人で抱えている経営者へ。</p>
       <div class="hero-meta">
         <div><b>2027年3月3日（水）</b>18:30〜20:30</div>
-        <div><b>八王子エルシィ</b>　定員100名</div>
+        <div><b>いちょうホール 小ホール</b>　参加費3,000円</div>
       </div>
       <a class="btn" href="https://peatix.com/event/5244343" target="_blank" rel="noopener noreferrer" aria-label="参加を申し込む（Peatixの申込ページが新しいタブで開きます）">参加を申し込む <span class="arr" aria-hidden="true">→</span></a>
       <p class="hero-note">お申し込みはPeatixで受け付けています</p>
@@ -196,63 +203,42 @@ footer a{color:#E2E4E2}
   <section class="section intro" id="concept">
     <div class="container intro-grid">
       <div class="intro-copy">
-        <span class="label">このイベントについて</span>
-        <h2 class="section-title">主役は、<br>参加する100人。</h2>
-        <p class="lead">講演を聴いて学ぶだけでなく、<strong>参加する一人ひとりの挑戦を、言葉にして残します。</strong></p>
-        <p>八王子・多摩で挑戦している100人が、一人一枚の「札」となってWebサイトに並びます。<strong>一番札は、横川竟氏。</strong>そして、あなたにもあなたの札があります。</p>
-        <p>大きな挑戦も、小さな一歩も。ここに集まる100人の物語が、次の誰かの挑戦を後押しすることを目指します。</p>
+        <span class="label">このフォーラムについて</span>
+        <h2 class="section-title">儲けるために、<br>無理をしていないか。</h2>
+        <p class="lead">原材料の値上がり、人手不足、事業承継。<strong>社長の判断は、社員にも家族にも相談できないことばかりです。</strong></p>
+        <p>横川竟氏は、兄弟とともに「すかいらーく」を創業し、日本の外食を変えました。その後、自ら創った会社を離れる決断をし、75歳でもう一度ゼロから「高倉町珈琲」を始めています。</p>
+        <p>その歩みの原点は、17歳から4年間、築地の問屋で教わった商売の原則<strong>「売れて・喜ばれて・儲かる」</strong>です。この夜は、その原則と生き方を横川氏ご自身の言葉で伺い、<strong>自分は何を守る経営者なのか</strong>を問い直します。</p>
       </div>
-      <div class="board" role="img" aria-label="100枚の札が並ぶWebサイトのイメージ。一番札は横川竟氏で、残りの札は参加者の物語で灯っていく。">
-        <div class="board-head"><span>挑戦者の札</span><span>灯った札 <b>1</b> / 100</span></div>
-        <div class="fuda-grid" aria-hidden="true">
-          <div class="fuda lit"><span class="no">1</span><span class="nm">横川竟</span></div>
-          <div class="fuda"><span class="no">2</span></div>
-          <div class="fuda"><span class="no">3</span></div>
-          <div class="fuda"><span class="no">4</span></div>
-          <div class="fuda"><span class="no">5</span></div>
-          <div class="fuda"><span class="no">6</span></div>
-          <div class="fuda"><span class="no">7</span></div>
-          <div class="fuda"><span class="no">8</span></div>
-          <div class="fuda"><span class="no">9</span></div>
-          <div class="fuda"><span class="no">10</span></div>
-        </div>
-        <p class="board-foot">参加者の物語ができるたびに、札が一枚ずつ灯ります。公開はご本人の承認後です。</p>
-        <a class="board-link" href="fuda.html">札の一覧を見る →</a>
+      <div class="quotes" role="group" aria-label="横川竟氏のことば">
+        <p class="q-head">横川竟氏のことば</p>
+        <blockquote>「儲ける」ために無理をすると、嘘をつく危険もあります。<cite>寄稿「売れて・喜ばれて・儲かる」より</cite></blockquote>
+        <blockquote>貧乏や困難は財産なんです。<cite>『致知』2026年6月号 対談より</cite></blockquote>
+        <blockquote>お客様が喜んでくれるから、苦労が苦労でなくなるんですよ。<cite>『致知』2026年6月号 対談より</cite></blockquote>
       </div>
     </div>
   </section>
 
   <section class="section steps" id="experience">
     <div class="container">
-      <span class="label">参加するとできること</span>
-      <h2 class="section-title">あなたの挑戦が、<br>一枚の「札」になるまで。</h2>
-      <p>原稿を書く必要はありません。あなた自身の言葉で、いまの挑戦を聞かせてください。</p>
+      <span class="label">この夜に持ち帰れるもの</span>
+      <h2 class="section-title">明日の経営に、<br>ひとつの軸を。</h2>
       <ol class="step-grid">
-        <li class="step"><div class="step-n">1</div><h3>参加を申し込む</h3><p>Peatixからお申し込みください。</p></li>
-        <li class="step"><div class="step-n">2</div><h3>4つの質問に答える</h3><p>申込後にご案内する専用ページで、声で答えます。所要10分ほど。文字でも答えられます。</p></li>
-        <li class="step"><div class="step-n">3</div><h3>あなたの物語をつくる</h3><p>お話をもとに、あなたの挑戦を紹介する個人ページの原稿をおつくりします。</p></li>
-        <li class="step"><div class="step-n">4</div><h3>確認して、札を公開</h3><p>原稿をご本人が確認・承認したあとに、100人のサイトに掲載します。</p></li>
+        <li class="step"><div class="step-n">1</div><h3>変わらない商売の原則</h3><p>しらすの10グラム売り、海苔の一枚売り。団地のお母さんの声から生まれた「売れて・喜ばれて・儲かる」の順番。</p></li>
+        <li class="step"><div class="step-n">2</div><h3>苦しいときの支え</h3><p>貧しかった少年時代、会社を離れた決断、75歳からの再出発。何度でも立ち上がれた理由。</p></li>
+        <li class="step"><div class="step-n">3</div><h3>自分が守るもの</h3><p>対談を通して、お客様、働く人、次の世代へ渡す思い。自分にとって守るべきものは何かを考えます。</p></li>
+        <li class="step"><div class="step-n">4</div><h3>明日からの一つの実践</h3><p>聞いて終わりにせず、翌日から実行する行動を一つだけ決めて帰っていただきます。</p></li>
       </ol>
-      <div class="assure"><span class="assure-mark" aria-hidden="true">✓</span><div><b>公開は、必ずご本人の承認後です。</b>原稿をご確認いただき、承認をいただくまで、個人ページは公開しません。</div></div>
-      <details class="q4"><summary>お聞きする4つの質問を見る</summary>
-        <ol>
-          <li>いま、どんな挑戦をしていますか。</li>
-          <li>その挑戦を始めた理由、続けている理由は何ですか。いちばん苦しかったときのことも聞かせてください。</li>
-          <li>仕事や人生で、大切にしている価値観は何ですか。そのきっかけになった出来事も聞かせてください。</li>
-          <li>3月3日に向けて、そしてその先へ、どんな宣言をしますか。</li>
-        </ol>
-      </details>
     </div>
   </section>
 
   <section class="section speakers" id="speakers">
     <div class="container">
       <span class="label">特別講演・対談</span>
-      <h2 class="section-title">挑戦し続ける人の、<br>言葉に出会う。</h2>
+      <h2 class="section-title">商売の道を歩き続ける人の、<br>言葉に出会う。</h2>
       <article class="speaker-card">
         <div class="photo">写真は<br>準備中です</div>
         <div>
-          <div class="speaker-role">特別講演　一番札</div>
+          <div class="speaker-role">特別講演「売れて・喜ばれて・儲かる」</div>
           <h3 class="speaker-name">横川 竟<small>よこかわ きわむ</small></h3>
           <p class="speaker-affil">株式会社高倉町珈琲 代表取締役会長</p>
           <p class="speaker-desc">兄弟とともに「すかいらーく」を創業。75歳で八王子市高倉町に「高倉町珈琲」を創業しました。「いつも新鮮、いつも親切」を掲げ、「商売は正直であること」を貫いてきた経営者です。</p>
@@ -264,12 +250,12 @@ footer a{color:#E2E4E2}
           <div class="speaker-role">対談</div>
           <h3 class="speaker-name">小林 りょうこ<small>こばやし りょうこ</small></h3>
           <p class="speaker-affil">東京都倫理法人会 元会長</p>
-          <p class="speaker-desc">横川竟氏との対談で、挑戦を続ける理由と、その支えになっているものを掘り下げます。</p>
+          <p class="speaker-desc">倫理経営を実践してきた経営者として、横川竟氏の歩みに問いかけ、その考え方の根っこにあるものを掘り下げます。</p>
         </div>
       </article>
       <div class="dialogue">
         <span class="label">対談テーマ</span>
-        <h3>なぜ、挑戦し続けるのか</h3>
+        <h3>経営者は、何を守るのか</h3>
         <p>横川 竟 氏 × 小林 りょうこ 氏</p>
       </div>
     </div>
@@ -280,9 +266,11 @@ footer a{color:#E2E4E2}
       <span class="label">当日の流れ</span>
       <h2 class="section-title">3月3日のプログラム</h2>
       <div class="schedule">
-        <div class="schedule-item"><time datetime="18:30">18:30</time><div><strong>開会</strong></div></div>
-        <div class="schedule-item"><time datetime="18:40">18:40</time><div><strong>特別講演　横川 竟 氏</strong><small>約45分</small></div></div>
-        <div class="schedule-item"><time datetime="19:40">19:40</time><div><strong>対談　横川 竟 氏 × 小林 りょうこ 氏</strong><small>約30分</small></div></div>
+        <div class="schedule-item"><time datetime="18:00">18:00</time><div><strong>受付開始</strong></div></div>
+        <div class="schedule-item"><time datetime="18:30">18:30</time><div><strong>開会・主催者あいさつ</strong></div></div>
+        <div class="schedule-item"><time datetime="18:40">18:40</time><div><strong>特別講演「売れて・喜ばれて・儲かる」　横川 竟 氏</strong><small>約45分</small></div></div>
+        <div class="schedule-item"><time datetime="19:40">19:40</time><div><strong>対談「経営者は、何を守るのか」　横川 竟 氏 × 小林 りょうこ 氏</strong><small>約30分</small></div></div>
+        <div class="schedule-item"><time datetime="20:10">20:10</time><div><strong>明日からの一つの実践</strong><small>倫理法人会のご紹介を含みます</small></div></div>
         <div class="schedule-item"><time datetime="20:30">20:30</time><div><strong>閉会</strong></div></div>
       </div>
       <p class="small">プログラムと時間は予定です。変更になる場合があります。</p>
@@ -294,14 +282,14 @@ footer a{color:#E2E4E2}
       <span class="label">参加のご案内</span>
       <h2 class="section-title">開催概要</h2>
       <dl class="detail-table">
-        <div class="detail-item"><dt>イベント名</dt><dd>多摩の挑戦者100人<span class="sub">八王子経営者フォーラム2027</span></dd></div>
-        <div class="detail-item"><dt>日時</dt><dd>2027年3月3日（水）18:30〜20:30<span class="sub">受付開始 18:00（予定）</span></dd></div>
-        <div class="detail-item"><dt>会場</dt><dd>八王子エルシィ<span class="sub">東京都八王子市八日町6-7<br>JR八王子駅・京王八王子駅から</span></dd></div>
+        <div class="detail-item"><dt>名称</dt><dd>八王子経営者フォーラム2027<span class="sub">経営者は、何を守るのか</span></dd></div>
+        <div class="detail-item"><dt>日時</dt><dd>2027年3月3日（水）18:30〜20:30<span class="sub">受付開始 18:00</span></dd></div>
+        <div class="detail-item"><dt>会場</dt><dd>八王子市芸術文化会館 いちょうホール（小ホール）<span class="sub">東京都八王子市本町24-1<br>JR八王子駅北口から徒歩約13分</span></dd></div>
+        <div class="detail-item"><dt>対象</dt><dd>中小企業の経営者・後継者・経営幹部<span class="sub">倫理法人会の会員でない方も歓迎します</span></dd></div>
+        <div class="detail-item"><dt>参加費</dt><dd>3,000円（税込）<span class="sub">※閉会後の多目的室でのご案内（お茶・ケーキ付き）は、倫理法人会への入会をご検討のゲスト様に限ったご案内制の場です。</span></dd></div>
         <div class="detail-item"><dt>定員</dt><dd>100名</dd></div>
-        <div class="detail-item"><dt>参加費</dt><dd>7,000円（税込）<span class="sub">お弁当・個人ページの制作を含みます</span></dd></div>
         <div class="detail-item"><dt>申込方法</dt><dd>Peatix<span class="sub"><a href="https://peatix.com/event/5244343" target="_blank" rel="noopener noreferrer">申込ページを開く</a></span></dd></div>
-        <div class="detail-item"><dt>主催</dt><dd>八王子市倫理法人会</dd></div>
-        <div class="detail-item"><dt>お問い合わせ</dt><dd>八王子市倫理法人会<span class="sub"><a href="https://rinri802.org/contact/" target="_blank" rel="noopener noreferrer">お問い合わせページ</a></span></dd></div>
+        <div class="detail-item"><dt>主催・お問い合わせ</dt><dd>八王子市倫理法人会<span class="sub"><a href="https://rinri802.org/contact/" target="_blank" rel="noopener noreferrer">お問い合わせページ</a></span></dd></div>
       </dl>
     </div>
   </section>
@@ -311,20 +299,19 @@ footer a{color:#E2E4E2}
       <span class="label">参加の前に</span>
       <h2 class="section-title">よくある質問</h2>
       <div class="faq-list">
-        <details><summary>話すのが苦手です。録音しないといけませんか。</summary><p>文字で答えることもできます。録音の場合も、うまく話そうとしなくて大丈夫です。思い浮かんだ順にお話しください。</p></details>
-        <details><summary>個人ページは、いつ、どのように公開されますか。</summary><p>お話をもとにつくった原稿をメールでお送りします。ご本人に確認・承認いただいてから公開します。修正のご希望も承ります。</p></details>
-        <details><summary>公開したページを取り下げることはできますか。</summary><p>できます。ご連絡いただければ、いつでも公開を取り下げます。</p></details>
-        <details><summary>倫理法人会の会員でなくても参加できますか。</summary><p>どなたでもご参加いただけます。八王子・多摩で挑戦している方、これから挑戦しようとしている方をお待ちしています。</p></details>
-        <details><summary>当日は参加せず、個人ページだけつくることはできますか。</summary><p>準備中です。決まり次第、このページでお知らせします。</p></details>
+        <details><summary>倫理法人会の会員でなくても参加できますか。</summary><p>どなたでもご参加いただけます。経営者・後継者・経営幹部の方を中心に、これからの経営を考えたい方をお待ちしています。</p></details>
+        <details><summary>倫理法人会とは、どんな会ですか。</summary><p>「純粋倫理」という生活の法則を学び、経営と家庭で実践する経営者の会です。八王子市倫理法人会では、毎週金曜の朝6時25分からモーニングセミナーを開いています。</p></details>
+        <details><summary>当日、入会を勧められますか。</summary><p>会場で入会をお願いすることはありません。倫理法人会に関心をお持ちのゲスト様には、閉会後に個別にご案内する場を設けています。</p></details>
+        <details><summary>一人で参加しても大丈夫ですか。</summary><p>大丈夫です。受付で会員がお迎えし、ご案内します。</p></details>
       </div>
     </div>
   </section>
 
   <section class="final-cta">
     <div class="container">
-      <span class="label">100人の一人として</span>
-      <h2>あなたの挑戦を、<br>一枚の札に。</h2>
-      <p>挑戦し続ける人の言葉に学び、同じ地域で挑む仲間と出会い、あなた自身の挑戦を言葉にする。3月3日、エルシィでお待ちしています。</p>
+      <span class="label">3月3日、いちょうホールで</span>
+      <h2>自分は、何を守る<br>経営者なのか。</h2>
+      <p>横川竟氏の言葉に学び、同じ地域の経営者と出会い、明日からの一つの実践を持ち帰る夜にします。</p>
       <a class="btn" href="https://peatix.com/event/5244343" target="_blank" rel="noopener noreferrer" aria-label="参加を申し込む（Peatixの申込ページが新しいタブで開きます）">参加を申し込む <span class="arr" aria-hidden="true">→</span></a>
       <p class="hero-note">お申し込みはPeatixで受け付けています</p>
     </div>
